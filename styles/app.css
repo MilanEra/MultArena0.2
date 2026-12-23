@@ -1,0 +1,1232 @@
+/* ==========================================================================
+   MultArena UI Implementation v1 — application styles
+   Built on top of the design-system components.css (Precision Planner B2).
+   Only app-specific structures live here; tokens and shared components
+   come from tokens.css / base.css / components.css.
+   ========================================================================== */
+
+/* ---- Sports radar strip ------------------------------------------------ */
+.ma-radar {
+  display: flex;
+  align-items: stretch;
+  border-bottom: 1px solid var(--ma-color-grid);
+  background: var(--ma-color-surface);
+}
+
+.ma-radar__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex: 0 0 auto;
+  padding: 0 14px;
+  background: var(--ma-color-accent);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  white-space: nowrap;
+}
+
+.ma-radar__brand i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  border: 2px solid rgb(255 255 255 / 55%);
+  border-top-color: #fff;
+  animation: ma-radar-spin 2.4s linear infinite;
+}
+
+@keyframes ma-radar-spin { to { transform: rotate(360deg); } }
+
+.ma-radar__window {
+  flex: 1 1 auto;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.ma-radar__track {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  padding: 8px 0;
+  animation: ma-radar-scroll 64s linear infinite;
+}
+
+.ma-radar__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding-right: 36px;
+  color: var(--ma-color-text-secondary);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.ma-radar__item i {
+  color: var(--ma-color-accent);
+  font-family: var(--ma-font-mono);
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+}
+
+.ma-radar__season {
+  flex: 0 0 auto;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  padding: 0 14px 0 12px;
+  border-left: 1px solid var(--ma-color-grid);
+  background: var(--ma-color-surface);
+  color: var(--ma-color-text-tertiary);
+  font-family: var(--ma-font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  white-space: nowrap;
+}
+
+.ma-radar__window {
+  -webkit-mask-image: linear-gradient(to right, black 0, black 92%, transparent 100%);
+  mask-image: linear-gradient(to right, black 0, black 92%, transparent 100%);
+}
+
+@media (max-width: 767px) {
+  .ma-radar__season { display: none; }
+  .ma-radar__brand { padding: 0 10px; letter-spacing: 0.1em; }
+}
+
+/* ---- App bar extras ---------------------------------------------------- */
+.ma-sportline {
+  height: 4px;
+  background: linear-gradient(90deg,
+    var(--ma-sport-football) 0 25%,
+    var(--ma-sport-tennis) 25% 50%,
+    var(--ma-sport-basketball) 50% 75%,
+    var(--ma-sport-hockey) 75% 100%);
+}
+
+.ma-appbar__utility {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.ma-appbar .ma-search { position: relative; }
+
+.ma-search-results {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  z-index: 60;
+  max-height: min(420px, 62vh);
+  overflow-y: auto;
+  padding: 6px;
+  border: 1px solid var(--ma-color-grid-strong);
+  border-radius: var(--ma-radius-lg);
+  background: var(--ma-color-surface);
+  box-shadow: var(--ma-shadow-popover);
+}
+
+.ma-search-results__group-label {
+  padding: 8px 10px 5px;
+  color: var(--ma-color-text-tertiary);
+  font-family: var(--ma-font-mono);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.ma-search-result {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: var(--ma-radius-sm);
+  background: transparent;
+  color: var(--ma-color-text-primary);
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.ma-search-result:hover,
+.ma-search-result[data-active="true"] {
+  background: var(--ma-color-surface-subtle);
+}
+
+.ma-search-result__dot {
+  width: 8px;
+  height: 8px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: var(--ma-color-grid-strong);
+}
+
+.ma-search-result__meta {
+  margin-left: auto;
+  color: var(--ma-color-text-tertiary);
+  font-family: var(--ma-font-mono);
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.ma-search-empty {
+  padding: 14px 10px;
+  color: var(--ma-color-text-secondary);
+  font-size: 13px;
+}
+
+/* ---- Calendar toolbar --------------------------------------------------- */
+.ma-toolbar-spacer { flex: 1 1 auto; }
+
+.ma-tz-select {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--ma-color-text-tertiary);
+  font-family: var(--ma-font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+
+.ma-tz-select select {
+  min-height: 34px;
+  padding: 0 8px;
+  border: 1px solid var(--ma-color-grid);
+  border-radius: var(--ma-radius-sm);
+  background: var(--ma-color-surface);
+  color: var(--ma-color-text-primary);
+  font-family: var(--ma-font-mono);
+  font-size: 12px;
+}
+
+/* Timezone Clock (spec PART 2): current time of the selected display zone,
+ * inside the existing TZ label. Monospace, tabular, distinct but calm;
+ * "PER EVENT" is the per-event-mode indicator (no single zone exists). */
+.ma-tz-clock {
+  padding: 2px 7px;
+  border: 1px solid var(--ma-color-grid);
+  border-radius: var(--ma-radius-sm);
+  background: var(--ma-color-surface);
+  color: var(--ma-color-text-primary);
+  font-family: var(--ma-font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+.ma-tz-clock[data-mode="event"] {
+  color: var(--ma-color-text-tertiary);
+  font-weight: 500;
+  letter-spacing: 0.1em;
+}
+@media (max-width: 640px) {
+  .ma-tz-clock { font-size: 11px; padding: 1px 5px; }
+}
+
+/* ---- Filter bar --------------------------------------------------------- */
+.ma-filter-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 0 0 176px; /* stable width so Clear never shifts the chips */
+}
+
+.ma-filter-heading__label {
+  color: var(--ma-color-text-tertiary);
+  font-family: var(--ma-font-mono);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  white-space: nowrap;
+}
+
+.ma-filter-clear {
+  border: 1px solid var(--ma-color-grid);
+  border-radius: var(--ma-radius-sm);
+  background: var(--ma-color-surface);
+  color: var(--ma-color-text-secondary);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 3px 10px;
+  min-height: 26px;
+  cursor: pointer;
+}
+
+.ma-filter-clear:hover { color: var(--ma-color-danger); border-color: #D3A9AF; }
+
+@media (max-width: 767px) {
+  /* Filter bar becomes: heading row + horizontally scrollable chip strip */
+  .ma-filterbar__inner { display: flex; flex-direction: column; align-items: stretch; gap: 6px; }
+  .ma-filter-heading { flex-basis: auto; }
+  .ma-chip-row {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    scrollbar-width: thin;
+    -webkit-mask-image: linear-gradient(to right, black 0, black 92%, transparent 100%);
+    mask-image: linear-gradient(to right, black 0, black 92%, transparent 100%);
+  }
+  .ma-chip { min-height: 38px; }
+}
+
+/* ---- Calendar surface ---------------------------------------------------- */
+.ma-calendar-surface {
+  border: 1px solid var(--ma-color-grid);
+  border-radius: var(--ma-radius-lg);
+  background: var(--ma-color-surface);
+  overflow: hidden;
+}
+
+.ma-calendar-note {
+  padding: 10px 14px;
+  border-top: 1px solid var(--ma-color-grid);
+  color: var(--ma-color-text-tertiary);
+  font-size: 11.5px;
+}
+
+/* ---- All-day band (Day + Week) ------------------------------------------- */
+.ma-allday {
+  display: grid;
+  gap: 4px;
+  padding: 8px 10px 10px;
+  border-bottom: 1px solid var(--ma-color-grid);
+  background: var(--ma-color-surface-subtle);
+}
+
+.ma-allday__label {
+  color: var(--ma-color-text-tertiary);
+  font-family: var(--ma-font-mono);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+}
+
+/* Bar identity: the element's local vars (registry entry via inline
+ * style) drive the accent; the soft tint + AA ink live in the base rule
+ * (components.css). */
+.ma-series-bar { border-left: 3px solid var(--ma-color-grid-strong); }
+.ma-series-bar[data-sport] { border-left-color: var(--ma-sport); }
+
+/* ---- Day timeline --------------------------------------------------------- */
+.ma-day-scroll {
+  position: relative;
+  max-height: 640px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+
+.ma-day-scroll .ma-time-grid { min-height: 1152px; }
+
+.ma-day-events { position: relative; }
+
+.ma-day-events .ma-event {
+  position: absolute;
+  padding: 6px 8px 7px 9px;
+  overflow: hidden;
+  text-align: left;
+  cursor: pointer;
+}
+
+.ma-day-events .ma-event__title { font-size: 12.5px; line-height: 1.35; }
+
+.ma-event__end {
+  margin-top: 3px;
+  color: var(--ma-color-text-tertiary);
+  font-family: var(--ma-font-mono);
+  font-size: 11px;
+}
+
+.ma-event__edge {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 4px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: var(--ma-color-accent-soft);
+  color: var(--ma-color-accent);
+  font-family: var(--ma-font-mono);
+  font-size: 10px;
+  letter-spacing: 0.04em;
+}
+
+.ma-day-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--ma-color-grid);
+  background: var(--ma-color-surface);
+}
+
+.ma-day-summary__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--ma-color-text-secondary);
+  font-size: 12px;
+}
+
+.ma-day-summary__item b { font-family: var(--ma-font-mono); font-weight: 500; }
+
+/* ---- Week grid ------------------------------------------------------------- */
+.ma-week-allday {
+  display: grid;
+  grid-template-columns: var(--ma-time-axis-width) repeat(7, minmax(0, 1fr));
+  border-top: 1px solid var(--ma-color-grid);
+  border-bottom: 1px solid var(--ma-color-grid);
+  background: var(--ma-color-surface-subtle);
+}
+
+.ma-week-allday__label {
+  padding: 8px 8px 8px 0;
+  border-right: 1px solid var(--ma-color-grid);
+  color: var(--ma-color-text-tertiary);
+  font-family: var(--ma-font-mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-align: right;
+  align-self: start;
+}
+
+.ma-week-allday__lane {
+  position: relative;
+  min-height: 32px;
+  margin-top: 2px;
+}
+
+.ma-week-allday .ma-series-bar {
+  position: absolute;
+  top: 0;
+  bottom: 2px;
+  width: calc(100% + 1px);
+}
+
+.ma-week-day__body .ma-event {
+  position: absolute;
+  top: 2px;
+  padding: 4px 6px 5px 7px;
+  overflow: hidden;
+  text-align: left;
+  cursor: pointer;
+}
+
+.ma-week-day__body .ma-event__title {
+  font-size: 11.5px;
+  line-height: 1.3;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.ma-week-day__body .ma-event__time { font-size: 11px; margin-bottom: 2px; }
+
+.ma-week-day__sport-dots {
+  display: flex;
+  gap: 3px;
+  margin-top: 4px;
+}
+
+.ma-week-day__sport-dots i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+.ma-week-day--weekend .ma-week-day__head,
+.ma-week-day--weekend .ma-week-day__body { background: #FCFBF6; }
+
+/* ---- Mobile week / day agenda ----------------------------------------------- */
+.ma-mobile-agenda-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 14px 12px 6px;
+}
+
+.ma-mobile-agenda-head h3 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.ma-mobile-agenda-head span {
+  color: var(--ma-color-text-tertiary);
+  font-family: var(--ma-font-mono);
+  font-size: 11px;
+}
+
+.ma-conflict-group {
+  margin: 0 10px 10px;
+  border: 1px dashed #B9C9F0;
+  border-radius: var(--ma-radius-md);
+  background: var(--ma-color-accent-soft);
+  padding: 7px 7px 8px;
+}
+
+.ma-conflict-group__label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 2px 6px;
+  color: var(--ma-color-accent);
+  font-family: var(--ma-font-mono);
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+}
+
+.ma-conflict-group .ma-agenda-row { border-bottom-color: #D6DFF5; }
+
+.ma-conflict-group .ma-agenda-row:last-child { border-bottom: 0; }
+
+.ma-agenda-row .ma-event__title { font-size: 13px; font-weight: 600; }
+
+.ma-agenda-row__body { min-width: 0; }
+
+.ma-agenda-row__sport {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 2px;
+  color: var(--ma-color-text-tertiary);
+  font-size: 11px;
+}
+
+/* ---- Month view ---------------------------------------------------------------- */
+.ma-month-weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  border-bottom: 1px solid var(--ma-color-grid);
+  background: var(--ma-color-surface);
+}
+
+.ma-month-weekdays span {
+  padding: 7px 9px;
+  color: var(--ma-color-text-tertiary);
+  font-family: var(--ma-font-mono);
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-align: right;
+}
+
+.ma-month-weekdays span:last-child,
+.ma-month-weekdays span:nth-child(6) { color: var(--ma-color-text-secondary); }
+
+.ma-month-cell {
+  position: relative;
+  cursor: pointer;
+}
+
+.ma-month-cell--weekend { background: #FCFBF6; }
+
+.ma-month-cell--outside {
+  cursor: default;
+  background: repeating-linear-gradient(45deg, #F5F6F2 0 5px, #EFF0EB 5px 10px);
+}
+
+.ma-month-cell--selected { box-shadow: inset 0 0 0 2px var(--ma-color-accent); }
+
+.ma-month-cell__count { cursor: inherit; }
+
+.ma-month-cell__count--hot { color: var(--ma-color-danger); font-weight: 500; }
+
+/* Month cells: the lane band renders edge-to-edge (no cell padding) so
+   series bars connect through the 1px grid gap between cells. */
+.ma-month-cell { padding: 0; }
+
+.ma-month-cell__top { padding: 7px 8px 4px; }
+
+.ma-month-cell__items { padding: 0 8px 7px; }
+
+.ma-month-lanes {
+  display: grid;
+  gap: 3px;
+  margin: 0 -1px;
+  padding: 1px 0 5px;
+}
+
+.ma-lane-row { position: relative; height: 17px; }
+
+.ma-series-seg {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0 7px;
+  border: 1px solid var(--ma-color-grid-strong);
+  background: var(--ma-color-surface-subtle);
+  color: var(--ma-color-text-secondary);
+  font-size: 10.5px;
+  font-weight: 700; /* slightly heavier for readability on tints */
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  cursor: pointer;
+}
+/* Fragments of one event carry its sport tint (data-sport from the
+ * renderer + --ma-sport-* properties from the registry). */
+.ma-series-seg[data-sport] {
+  background: linear-gradient(90deg, var(--ma-sport-soft) 0%, var(--ma-color-surface) 130%);
+  color: var(--ma-sport-ink, var(--ma-color-text-secondary));
+  border-color: var(--ma-sport-border, var(--ma-color-grid-strong));
+}
+
+.ma-series-seg__title { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+
+.ma-series-seg--start { left: 6px; border-radius: 5px 2px 2px 5px; }
+.ma-series-seg--end { right: 6px; border-radius: 2px 5px 5px 2px; }
+.ma-series-seg--start.ma-series-seg--end { border-radius: 5px; }
+
+/* Segment identity: local vars from the registry entry (inline on the
+ * element); text ink is AA-verified per sport by the registry. */
+.ma-series-seg[data-sport] {
+  background: linear-gradient(90deg, var(--ma-sport-soft) 0%, var(--ma-color-surface) 130%);
+  color: var(--ma-sport-ink);
+  border-color: var(--ma-sport-border);
+}
+.ma-series-seg--start[data-sport] { border-left: 3px solid var(--ma-sport); }
+
+.ma-series-seg__range {
+  font-family: var(--ma-font-mono);
+  font-size: 9.5px;
+  font-weight: 400;
+  color: var(--ma-color-text-tertiary);
+}
+
+.ma-month-pill {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  width: 100%;
+  min-height: 18px;
+  padding: 1px 6px 1px 5px;
+  border: 1px solid var(--ma-color-grid);
+  border-radius: 5px;
+  background: var(--ma-color-surface);
+  color: var(--ma-color-text-primary);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: left;
+  cursor: pointer;
+}
+
+.ma-month-pill:hover { border-color: var(--ma-color-grid-strong); background: var(--ma-color-surface-subtle); }
+/* Sport-tinted pill (v1.1): the pill carries its sport's local vars —
+ * marker dot + subtle tint + AA ink title; hover/focus keep the identity. */
+.ma-month-pill[data-sport] {
+  background: linear-gradient(90deg, var(--ma-sport-soft) 0%, var(--ma-color-surface) 110%);
+  color: var(--ma-sport-ink);
+  border-color: var(--ma-sport-border);
+}
+.ma-month-pill[data-sport]:hover, .ma-month-pill[data-sport]:focus-visible {
+  border-color: var(--ma-sport);
+  background: linear-gradient(90deg, var(--ma-sport-soft) 0%, var(--ma-color-surface-subtle) 110%);
+}
+
+.ma-month-pill i {
+  width: 6px;
+  height: 6px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+}
+
+.ma-month-pill span {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.ma-month-pill--tbc { border-style: dashed; }
+
+.ma-month-more {
+  width: 100%;
+  padding: 2px 0 0;
+  border: 0;
+  background: none;
+  color: var(--ma-color-accent);
+  font-family: var(--ma-font-mono);
+  font-size: 10.5px;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+}
+
+.ma-month-more:hover { text-decoration: underline; }
+
+.ma-month-day-agenda {
+  margin-top: 12px;
+  border: 1px solid var(--ma-color-grid);
+  border-radius: var(--ma-radius-lg);
+  background: var(--ma-color-surface);
+}
+
+@media (max-width: 767px) {
+  .ma-lane-row { height: 9px; }
+  .ma-series-seg { border-radius: 3px; padding: 0 4px; }
+  .ma-series-seg--start { left: 3px; }
+  .ma-series-seg--end { right: 3px; }
+  .ma-series-seg__title, .ma-series-seg__range { display: none; }
+  .ma-month-pill span { font-size: 10.5px; }
+  .ma-month-pill time { display: none; }
+}
+
+/* ---- Year view ------------------------------------------------------------------- */
+.ma-year-profile__bar--peak { background: var(--ma-heat-4); }
+.ma-year-profile__bar--selected { background: var(--ma-color-accent); outline: 2px solid var(--ma-color-accent-soft); }
+
+.ma-year-profile__name {
+  color: var(--ma-color-text-secondary);
+  font-family: var(--ma-font-mono);
+  font-size: 10px;
+  letter-spacing: 0.04em;
+}
+
+.ma-year-profile__total {
+  color: var(--ma-color-text-primary);
+  font-family: var(--ma-font-mono);
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.ma-heatmap-wd {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 3px;
+  margin-bottom: 4px;
+  color: var(--ma-color-text-tertiary);
+  font-family: var(--ma-font-mono);
+  font-size: 9px;
+  text-align: center;
+}
+
+.ma-year-month__foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  margin-top: 8px;
+  color: var(--ma-color-text-tertiary);
+  font-family: var(--ma-font-mono);
+  font-size: 10.5px;
+}
+
+.ma-year-yearfoot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  margin-top: 10px;
+}
+
+/* ---- Event details panel ----------------------------------------------------------- */
+.ma-panel-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  background: rgb(26 29 33 / 32%);
+}
+
+.ma-panel {
+  position: fixed;
+  z-index: 90;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(420px, 100%);
+  display: flex;
+  flex-direction: column;
+  background: var(--ma-color-surface);
+  border-left: 1px solid var(--ma-color-grid);
+  box-shadow: -12px 0 40px rgb(26 29 33 / 14%);
+}
+
+.ma-panel__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--ma-color-grid);
+}
+
+.ma-panel__kicker {
+  color: var(--ma-color-text-tertiary);
+  font-family: var(--ma-font-mono);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+}
+
+.ma-panel__body {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: 16px;
+}
+
+.ma-panel__sport {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 10px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.ma-panel h2 {
+  margin: 0 0 8px;
+  font-size: 20px;
+  line-height: 1.25;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.ma-panel__description {
+  margin: 0 0 14px;
+  color: var(--ma-color-text-secondary);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.ma-panel__meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.ma-meta-cell {
+  padding: 9px 11px;
+  border: 1px solid var(--ma-color-grid);
+  border-radius: var(--ma-radius-md);
+  background: var(--ma-color-surface-subtle);
+}
+
+.ma-meta-cell span {
+  display: block;
+  color: var(--ma-color-text-tertiary);
+  font-family: var(--ma-font-mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.ma-meta-cell strong {
+  display: block;
+  margin-top: 3px;
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.ma-panel__overlap {
+  margin-bottom: 14px;
+  padding: 11px 12px;
+  border: 1px solid var(--ma-color-grid);
+  border-left: 3px solid var(--ma-color-accent);
+  border-radius: var(--ma-radius-md);
+  background: var(--ma-color-surface);
+}
+
+.ma-panel__overlap h3 {
+  margin: 0 0 6px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ma-color-text-secondary);
+}
+
+.ma-panel__overlap p {
+  margin: 0;
+  color: var(--ma-color-text-secondary);
+  font-size: 12.5px;
+  line-height: 1.55;
+}
+
+.ma-panel__actions {
+  display: flex;
+  gap: 8px;
+  padding: 12px 16px;
+  border-top: 1px solid var(--ma-color-grid);
+  background: var(--ma-color-surface-subtle);
+}
+
+@media (max-width: 767px) {
+  .ma-panel {
+    top: auto;
+    left: 0;
+    right: 0;
+    width: auto;
+    max-height: 86vh;
+    border-left: 0;
+    border-top: 1px solid var(--ma-color-grid);
+    border-radius: 14px 14px 0 0;
+  }
+}
+
+/* ---- Settings ------------------------------------------------------------------------ */
+.ma-settings {
+  position: fixed;
+  z-index: 90;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(460px, calc(100vw - 32px));
+  padding: 0;
+  border: 1px solid var(--ma-color-grid-strong);
+  border-radius: var(--ma-radius-xl);
+  background: var(--ma-color-surface);
+  box-shadow: var(--ma-shadow-popover);
+}
+
+.ma-settings__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--ma-color-grid);
+}
+
+.ma-settings__head h2 { margin: 0; font-size: 16px; font-weight: 700; }
+
+.ma-settings__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 13px 16px;
+  border-bottom: 1px solid var(--ma-color-grid-subtle);
+}
+
+.ma-settings__row:last-of-type { border-bottom: 0; }
+
+.ma-settings__row strong { display: block; font-size: 13px; font-weight: 600; }
+
+.ma-settings__row small { display: block; margin-top: 2px; color: var(--ma-color-text-tertiary); font-size: 11.5px; }
+
+.ma-settings__row select {
+  min-height: 34px;
+  padding: 0 8px;
+  border: 1px solid var(--ma-color-grid);
+  border-radius: var(--ma-radius-sm);
+  background: var(--ma-color-surface);
+  font-size: 13px;
+}
+
+.ma-settings__foot {
+  padding: 10px 16px 14px;
+  color: var(--ma-color-text-tertiary);
+  font-size: 11px;
+}
+
+/* ---- Toast ------------------------------------------------------------------------------ */
+.ma-toast {
+  position: fixed;
+  z-index: 120;
+  left: 50%;
+  bottom: 22px;
+  transform: translate(-50%, 12px);
+  max-width: min(440px, calc(100vw - 32px));
+  padding: 9px 16px;
+  border: 1px solid var(--ma-color-grid-strong);
+  border-radius: 999px;
+  background: var(--ma-color-text-primary);
+  color: #fff;
+  font-size: 12.5px;
+  text-align: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--ma-transition-normal), transform var(--ma-transition-normal);
+}
+
+.ma-toast--show { opacity: 1; transform: translate(-50%, 0); }
+
+/* ---- Empty states ------------------------------------------------------------------------- */
+.ma-empty {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  padding: 44px 20px;
+  text-align: center;
+}
+
+.ma-empty__glyph {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px dashed var(--ma-color-grid-strong);
+  border-radius: 50%;
+  color: var(--ma-color-text-tertiary);
+  font-family: var(--ma-font-mono);
+  font-size: 16px;
+}
+
+.ma-empty strong { font-size: 14px; font-weight: 700; }
+
+.ma-empty p {
+  max-width: 420px;
+  margin: 0;
+  color: var(--ma-color-text-secondary);
+  font-size: 12.5px;
+  line-height: 1.55;
+}
+
+.ma-empty .ma-button { margin-top: 8px; }
+
+/* ---- Demo notice + footer -------------------------------------------------------------------- */
+.ma-demo-notice {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 14px;
+  padding: 10px 12px;
+  border: 1px dashed var(--ma-color-grid-strong);
+  border-radius: var(--ma-radius-md);
+  background: var(--ma-color-surface);
+  color: var(--ma-color-text-secondary);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.ma-demo-notice b { font-weight: 700; }
+
+.ma-demo-notice i {
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: var(--ma-color-accent-soft);
+  color: var(--ma-color-accent);
+  font-family: var(--ma-font-mono);
+  font-size: 11px;
+  font-style: normal;
+}
+
+.ma-page-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 0 30px;
+  border-top: 1px solid var(--ma-color-grid);
+  margin-top: 12px;
+  color: var(--ma-color-text-tertiary);
+  font-family: var(--ma-font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
+
+.ma-page-footer a { color: var(--ma-color-text-secondary); }
+
+/* ---- Utility ----------------------------------------------------------------------------------- */
+.ma-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  padding: 9px 12px;
+  color: var(--ma-color-text-secondary);
+  font-size: 11.5px;
+}
+
+.ma-legend > span { display: inline-flex; align-items: center; gap: 6px; }
+
+.ma-legend i {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+}
+
+.ma-legend .ma-legend--series { border: 1px solid var(--ma-color-grid-strong); border-left-width: 3px; background: var(--ma-color-surface-subtle); }
+.ma-legend .ma-legend--conflict { border: 1px dashed #B9C9F0; background: var(--ma-color-accent-soft); }
+.ma-legend .ma-legend--note { margin-left: auto; color: var(--ma-color-text-tertiary); }
+
+/* ---- Week heads and sport dot identity (per-sport accents) ---------------- */
+.ma-week-head-grid {
+  display: grid;
+  grid-template-columns: var(--ma-time-axis-width) repeat(7, minmax(0, 1fr));
+  border-top: 1px solid var(--ma-color-grid);
+  background: var(--ma-color-surface);
+}
+
+.ma-week-head-grid .ma-week-day { background: var(--ma-color-surface); }
+
+.ma-week-head-grid .ma-week-day--weekend { background: #FCFBF6; }
+
+.ma-week-head-spacer { border-right: 1px solid var(--ma-color-grid); }
+
+.ma-week-day--selected .ma-week-day__date {
+  color: var(--ma-color-accent);
+  font-weight: 600;
+}
+
+.ma-week-day--selected .ma-week-day__head {
+  background: var(--ma-color-accent-soft);
+}
+
+/* ---- Global event hover & focus (spec §3.3–3.5) ----------------------------
+ * The JS hover controller (event-hover.js) toggles .ma-hovered on EVERY
+ * fragment of the hovered event at once. Effects below are deliberately
+ * non-geometric (outline + surface tint + subtle shadow) — position/size
+ * never change, so no layout shift. Keyboard focus mirrors the look. */
+.ma-hovered,
+.ma-event:focus-visible,
+.ma-series-bar:focus-visible,
+.ma-series-seg:focus-visible,
+.ma-month-pill:focus-visible,
+.ma-agenda-row:focus-visible {
+  outline: 2px solid var(--ma-sport, var(--ma-color-accent));
+  outline-offset: 1px;
+  box-shadow: 0 2px 8px rgba(26, 29, 33, 0.18);
+  z-index: 5;
+}
+@media (prefers-reduced-motion: reduce) {
+  /* No emphasis transitions at all — the highlight stays instant/static. */
+  .ma-hovered { transition: none; }
+}
+
+/* Data-driven sport identity (v1.1 §4.3): every sport-aware element carries
+ * its OWN local custom properties (set inline by the renderer from the
+ * registry entry via sportStyleVars). One attribute rule covers EVERY
+ * registered sport — new sports need no new CSS, and colors can never
+ * leak between neighboring elements. */
+.ma-sport-dot[data-sport], .ma-search-result__dot[data-sport],
+.ma-agenda-row__sport i[data-sport], .ma-week-day__sport-dots i[data-sport],
+.ma-month-pill i[data-sport], .ma-panel__sport i[data-sport] {
+  background: var(--ma-sport-dot);
+}
+
+.ma-week-allday__grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 4px 4px;
+  min-width: 0;
+  flex: 1;
+  padding: 6px 6px 8px 0;
+}
+
+.ma-week-allday__grid .ma-series-bar {
+  position: static;
+  width: auto;
+  height: 28px;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.ma-series-bar__title {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ma-week-allday .ma-series-bar span.ma-series-bar__range { display: inline; }
+
+.ma-week-axis { border-right: 1px solid var(--ma-color-grid); padding-top: 8px; }
+
+/* Z1: calendar dates that do not exist in the selected timezone are
+   marked, never rendered as ordinary days. */
+.ma-month-cell--void { cursor: default; }
+.ma-month-cell--void .ma-month-cell__date { text-decoration: line-through; opacity: 0.45; }
+.ma-week-day--void .ma-week-day__date { text-decoration: line-through; opacity: 0.45; }
+.ma-week-day__body--void {
+  height: 864px;
+  background: repeating-linear-gradient(135deg, transparent 0 7px, var(--ma-color-grid-subtle) 7px 8px);
+  opacity: 0.5;
+}
+
+/* Week columns: one hairline per true local hour — 24 normally, 23 or 25 on
+   DST days (--hours is set per column by week.js). */
+.ma-week-day__body {
+  min-height: 0;
+  height: calc(var(--hours, 24) * 36px);
+  background-image: linear-gradient(to bottom, var(--ma-color-grid-subtle) 1px, transparent 1px);
+  background-size: 100% calc(100% / var(--hours, 24));
+}
+
+.ma-week-day__body .ma-event { min-height: 30px; }
+
+/* Day view hour axis: marks sit at their true fractions of the local day,
+   so 23-hour (spring) and 25-hour (autumn) days stay truthful. */
+.ma-day-scroll .ma-time-axis { position: relative; justify-content: start; }
+.ma-day-scroll .ma-time-axis span {
+  position: absolute;
+  right: 10px;
+  top: var(--y);
+  transform: translateY(-55%);
+  white-space: nowrap;
+}
+
+/* Month cell date */
+.ma-month-cell__date {
+  color: var(--ma-color-text-primary);
+  font-family: var(--ma-font-mono);
+  font-size: 12px;
+}
+
+.ma-month-cell--today .ma-month-cell__date {
+  display: inline-grid;
+  place-items: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 4px;
+  border-radius: 5px;
+  background: var(--ma-color-text-primary);
+  color: #fff;
+}
+
+.ma-month-cell--today.ma-month-cell--selected .ma-month-cell__date { background: var(--ma-color-accent); }
+
+.ma-year-month--selected { border-color: var(--ma-color-accent); box-shadow: inset 0 0 0 1px var(--ma-color-accent); }
+
+.ma-heatmap__day[data-selected="true"] { outline: 2px solid var(--ma-color-accent); outline-offset: -1px; }
+.ma-heatmap__day[data-today="true"] { outline: 2px solid var(--ma-color-text-primary); outline-offset: -1px; }
+.ma-heatmap__day--empty { background: transparent; }
+
+.ma-nav-link {
+  border: 0;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+
+/* Desktop/mobile presentation pairs */
+@media (max-width: 959px) {
+  .ma-desktop-only { display: none; }
+}
+
+@media (min-width: 960px) {
+  .ma-mobile-only { display: none !important; }
+}
+
+.ma-mobile-only .ma-day-selector__count {
+  color: var(--ma-color-text-tertiary);
+  font-family: var(--ma-font-mono);
+  font-size: 10px;
+}
+
+/* The hidden attribute must always win over component display rules */
+[hidden] { display: none !important; }

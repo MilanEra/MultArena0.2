@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "1.0.0",
+  "sportId": "football",
+  "scope": {
+    "gender": "men",
+    "ageCategory": "senior"
+  },
+  "events": []
+}

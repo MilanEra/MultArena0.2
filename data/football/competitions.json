@@ -1,0 +1,186 @@
+{
+  "schemaVersion": "1.0.0",
+  "sportId": "football",
+  "scope": {
+    "gender": "men",
+    "ageCategory": "senior"
+  },
+  "competitions": [
+    {
+      "id": "eng-premier-league",
+      "name": "Premier League",
+      "sportId": "football",
+      "competitionType": "league",
+      "scope": "national",
+      "gender": "men",
+      "ageCategory": "senior",
+      "status": "included",
+      "countryCode": "ENG",
+      "countryName": "England"
+    },
+    {
+      "id": "ita-serie-a",
+      "name": "Serie A",
+      "sportId": "football",
+      "competitionType": "league",
+      "scope": "national",
+      "gender": "men",
+      "ageCategory": "senior",
+      "status": "included",
+      "countryCode": "ITA",
+      "countryName": "Italy"
+    },
+    {
+      "id": "esp-la-liga",
+      "name": "La Liga",
+      "sportId": "football",
+      "competitionType": "league",
+      "scope": "national",
+      "gender": "men",
+      "ageCategory": "senior",
+      "status": "included",
+      "countryCode": "ESP",
+      "countryName": "Spain"
+    },
+    {
+      "id": "fra-ligue-1",
+      "name": "Ligue 1",
+      "sportId": "football",
+      "competitionType": "league",
+      "scope": "national",
+      "gender": "men",
+      "ageCategory": "senior",
+      "status": "included",
+      "countryCode": "FRA",
+      "countryName": "France"
+    },
+    {
+      "id": "deu-bundesliga",
+      "name": "Bundesliga",
+      "sportId": "football",
+      "competitionType": "league",
+      "scope": "national",
+      "gender": "men",
+      "ageCategory": "senior",
+      "status": "included",
+      "countryCode": "GER",
+      "countryName": "Germany"
+    },
+    {
+      "id": "eng-fa-cup",
+      "name": "FA Cup",
+      "sportId": "football",
+      "competitionType": "domestic_cup",
+      "scope": "national",
+      "gender": "men",
+      "ageCategory": "senior",
+      "status": "included",
+      "countryCode": "ENG",
+      "countryName": "England"
+    },
+    {
+      "id": "eng-efl-cup",
+      "name": "EFL Cup",
+      "sportId": "football",
+      "competitionType": "domestic_cup",
+      "scope": "national",
+      "gender": "men",
+      "ageCategory": "senior",
+      "status": "included",
+      "countryCode": "ENG",
+      "countryName": "England",
+      "aliases": [
+        "League Cup",
+        "Carabao Cup"
+      ]
+    },
+    {
+      "id": "ita-coppa-italia",
+      "name": "Coppa Italia",
+      "sportId": "football",
+      "competitionType": "domestic_cup",
+      "scope": "national",
+      "gender": "men",
+      "ageCategory": "senior",
+      "status": "included",
+      "countryCode": "ITA",
+      "countryName": "Italy"
+    },
+    {
+      "id": "esp-copa-del-rey",
+      "name": "Copa del Rey",
+      "sportId": "football",
+      "competitionType": "domestic_cup",
+      "scope": "national",
+      "gender": "men",
+      "ageCategory": "senior",
+      "status": "included",
+      "countryCode": "ESP",
+      "countryName": "Spain"
+    },
+    {
+      "id": "fra-coupe-de-france",
+      "name": "Coupe de France",
+      "sportId": "football",
+      "competitionType": "domestic_cup",
+      "scope": "national",
+      "gender": "men",
+      "ageCategory": "senior",
+      "status": "included",
+      "countryCode": "FRA",
+      "countryName": "France"
+    },
+    {
+      "id": "deu-dfb-pokal",
+      "name": "DFB-Pokal",
+      "sportId": "football",
+      "competitionType": "domestic_cup",
+      "scope": "national",
+      "gender": "men",
+      "ageCategory": "senior",
+      "status": "included",
+      "countryCode": "GER",
+      "countryName": "Germany"
+    },
+    {
+      "id": "uefa-champions-league",
+      "name": "UEFA Champions League",
+      "sportId": "football",
+      "competitionType": "continental_cup",
+      "scope": "continental",
+      "gender": "men",
+      "ageCategory": "senior",
+      "status": "included",
+      "countryCode": "UEFA",
+      "countryName": "Europe"
+    },
+    {
+      "id": "uefa-europa-league",
+      "name": "UEFA Europa League",
+      "sportId": "football",
+      "competitionType": "continental_cup",
+      "scope": "continental",
+      "gender": "men",
+      "ageCategory": "senior",
+      "status": "included",
+      "countryCode": "UEFA",
+      "countryName": "Europe",
+      "aliases": [
+        "Europa League"
+      ],
+      "sourceLabel": "League Europe"
+    },
+    {
+      "id": "uefa-conference-league",
+      "name": "UEFA Conference League",
+      "sportId": "football",
+      "competitionType": "continental_cup",
+      "scope": "continental",
+      "gender": "men",
+      "ageCategory": "senior",
+      "status": "included",
+      "countryCode": "UEFA",
+      "countryName": "Europe"
+    }
+  ]
+}

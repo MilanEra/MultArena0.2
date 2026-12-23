@@ -1,0 +1,98 @@
+:root {
+  /* Core surfaces — aligned to Precision Planner B2 */
+  --ma-color-canvas: #FAFAF8;
+  --ma-color-surface: #FFFFFF;
+  --ma-color-surface-subtle: #F5F6F2;
+  --ma-color-grid: #E5E6E1;
+  --ma-color-grid-subtle: #F0F1EC;
+  --ma-color-grid-strong: #C6C9C2;
+
+  /* Text and interaction */
+  --ma-color-text-primary: #1A1D21;
+  --ma-color-text-secondary: #454B53;
+  --ma-color-text-tertiary: #6A717C;
+  --ma-color-accent: #2450D6;
+  --ma-color-accent-hover: #1D43B8;
+  --ma-color-accent-soft: #E9EEFA;
+  --ma-color-focus: #2450D6;
+
+  /* Sport identities — base colours should be used mainly as markers/borders */
+  --ma-sport-football: #2E7D4F;
+  --ma-sport-football-ink: #236241;
+  --ma-sport-football-soft: #EAF3ED;
+  --ma-sport-football-border: #B7D2BF;
+
+  --ma-sport-tennis: #B98A1E;
+  --ma-sport-tennis-ink: #79570D;
+  --ma-sport-tennis-soft: #F8F1DF;
+  --ma-sport-tennis-border: #E4CE96;
+
+  --ma-sport-basketball: #C05A1C;
+  --ma-sport-basketball-ink: #A34717;
+  --ma-sport-basketball-soft: #F8EEE7;
+  --ma-sport-basketball-border: #E5BEA5;
+
+  --ma-sport-hockey: #3F6FA8;
+  --ma-sport-hockey-ink: #2F5888;
+  --ma-sport-hockey-soft: #EAF0F7;
+  --ma-sport-hockey-border: #BBCBDE;
+
+  /* Year heatmap: event density, not selection */
+  --ma-heat-0: #F1F2EE;
+  --ma-heat-1: #D9E1F7;
+  --ma-heat-2: #B6C7F0;
+  --ma-heat-3: #7F9CE0;
+  --ma-heat-4: #2450D6;
+
+  /* Feedback semantics — never reuse sport colours for system status */
+  --ma-color-success: #236241;
+  --ma-color-success-soft: #EAF3ED;
+  --ma-color-warning: #79570D;
+  --ma-color-warning-soft: #F8F1DF;
+  --ma-color-danger: #A12D3B;
+  --ma-color-danger-soft: #F8EDEF;
+  --ma-color-info: #2F5888;
+  --ma-color-info-soft: #EAF0F7;
+
+  /* Typography */
+  --ma-font-sans: "Inter", "Segoe UI", Arial, sans-serif;
+  --ma-font-mono: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
+  --ma-font-size-xs: 11px;
+  --ma-font-size-sm: 12px;
+  --ma-font-size-md: 14px;
+  --ma-font-size-lg: 16px;
+  --ma-font-size-xl: 20px;
+  --ma-font-size-2xl: 24px;
+  --ma-font-size-display: 32px;
+  --ma-line-height-tight: 1.25;
+  --ma-line-height-normal: 1.45;
+  --ma-line-height-relaxed: 1.6;
+
+  /* 4 px base spacing scale */
+  --ma-space-1: 4px;
+  --ma-space-2: 8px;
+  --ma-space-3: 12px;
+  --ma-space-4: 16px;
+  --ma-space-5: 20px;
+  --ma-space-6: 24px;
+  --ma-space-8: 32px;
+  --ma-space-10: 40px;
+  --ma-space-12: 48px;
+  --ma-space-16: 64px;
+
+  /* Geometry */
+  --ma-radius-sm: 6px;
+  --ma-radius-md: 8px;
+  --ma-radius-lg: 10px;
+  --ma-radius-xl: 12px;
+  --ma-border-width: 1px;
+  --ma-time-axis-width: 60px;
+  --ma-calendar-grid-unit: 24px;
+  --ma-content-max: 1440px;
+  --ma-content-gutter: 28px;
+
+  /* Elevation and transitions */
+  --ma-shadow-popover: 0 8px 24px rgb(26 29 33 / 10%);
+  --ma-transition-fast: 140ms ease-out;
+  --ma-transition-normal: 180ms ease-out;
+}

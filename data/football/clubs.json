@@ -1,0 +1,688 @@
+{
+  "schemaVersion": "1.0.0",
+  "sportId": "football",
+  "scope": {
+    "gender": "men",
+    "ageCategory": "senior",
+    "teamType": "club"
+  },
+  "source": {
+    "type": "user-provided-list",
+    "recordCount": 96,
+    "note": "Only club names and country grouping were imported. Standings, player statistics, attendance and goalkeeper fields from the source table were intentionally not imported."
+  },
+  "clubs": [
+    {
+      "id": "de-gladbach",
+      "name": "Gladbach",
+      "countryCode": "GER",
+      "countryName": "Germany",
+      "primaryLeagueId": "deu-bundesliga"
+    },
+    {
+      "id": "de-union-berlin",
+      "name": "Union Berlin",
+      "countryCode": "GER",
+      "countryName": "Germany",
+      "primaryLeagueId": "deu-bundesliga"
+    },
+    {
+      "id": "de-schalke-04",
+      "name": "Schalke 04",
+      "countryCode": "GER",
+      "countryName": "Germany",
+      "primaryLeagueId": "deu-bundesliga"
+    },
+    {
+      "id": "de-paderborn-07",
+      "name": "Paderborn 07",
+      "countryCode": "GER",
+      "countryName": "Germany",
+      "primaryLeagueId": "deu-bundesliga"
+    },
+    {
+      "id": "de-hamburger-sv",
+      "name": "Hamburger SV",
+      "countryCode": "GER",
+      "countryName": "Germany",
+      "primaryLeagueId": "deu-bundesliga"
+    },
+    {
+      "id": "de-mainz-05",
+      "name": "Mainz 05",
+      "countryCode": "GER",
+      "countryName": "Germany",
+      "primaryLeagueId": "deu-bundesliga"
+    },
+    {
+      "id": "de-koln",
+      "name": "Köln",
+      "countryCode": "GER",
+      "countryName": "Germany",
+      "primaryLeagueId": "deu-bundesliga"
+    },
+    {
+      "id": "de-hoffenheim",
+      "name": "Hoffenheim",
+      "countryCode": "GER",
+      "countryName": "Germany",
+      "primaryLeagueId": "deu-bundesliga"
+    },
+    {
+      "id": "de-stuttgart",
+      "name": "Stuttgart",
+      "countryCode": "GER",
+      "countryName": "Germany",
+      "primaryLeagueId": "deu-bundesliga"
+    },
+    {
+      "id": "de-werder-bremen",
+      "name": "Werder Bremen",
+      "countryCode": "GER",
+      "countryName": "Germany",
+      "primaryLeagueId": "deu-bundesliga"
+    },
+    {
+      "id": "de-frankfurt",
+      "name": "Frankfurt",
+      "countryCode": "GER",
+      "countryName": "Germany",
+      "primaryLeagueId": "deu-bundesliga"
+    },
+    {
+      "id": "de-elversberg",
+      "name": "Elversberg",
+      "countryCode": "GER",
+      "countryName": "Germany",
+      "primaryLeagueId": "deu-bundesliga"
+    },
+    {
+      "id": "de-augsburg",
+      "name": "Augsburg",
+      "countryCode": "GER",
+      "countryName": "Germany",
+      "primaryLeagueId": "deu-bundesliga"
+    },
+    {
+      "id": "de-rb-leipzig",
+      "name": "RB Leipzig",
+      "countryCode": "GER",
+      "countryName": "Germany",
+      "primaryLeagueId": "deu-bundesliga"
+    },
+    {
+      "id": "de-bayern-munich",
+      "name": "Bayern Munich",
+      "countryCode": "GER",
+      "countryName": "Germany",
+      "primaryLeagueId": "deu-bundesliga"
+    },
+    {
+      "id": "de-freiburg",
+      "name": "Freiburg",
+      "countryCode": "GER",
+      "countryName": "Germany",
+      "primaryLeagueId": "deu-bundesliga"
+    },
+    {
+      "id": "de-dortmund",
+      "name": "Dortmund",
+      "countryCode": "GER",
+      "countryName": "Germany",
+      "primaryLeagueId": "deu-bundesliga"
+    },
+    {
+      "id": "de-leverkusen",
+      "name": "Leverkusen",
+      "countryCode": "GER",
+      "countryName": "Germany",
+      "primaryLeagueId": "deu-bundesliga"
+    },
+    {
+      "id": "eng-crystal-palace",
+      "name": "Crystal Palace",
+      "countryCode": "ENG",
+      "countryName": "England",
+      "primaryLeagueId": "eng-premier-league"
+    },
+    {
+      "id": "eng-manchester-utd",
+      "name": "Manchester Utd",
+      "countryCode": "ENG",
+      "countryName": "England",
+      "primaryLeagueId": "eng-premier-league"
+    },
+    {
+      "id": "eng-ipswich-town",
+      "name": "Ipswich Town",
+      "countryCode": "ENG",
+      "countryName": "England",
+      "primaryLeagueId": "eng-premier-league"
+    },
+    {
+      "id": "eng-fulham",
+      "name": "Fulham",
+      "countryCode": "ENG",
+      "countryName": "England",
+      "primaryLeagueId": "eng-premier-league"
+    },
+    {
+      "id": "eng-sunderland",
+      "name": "Sunderland",
+      "countryCode": "ENG",
+      "countryName": "England",
+      "primaryLeagueId": "eng-premier-league"
+    },
+    {
+      "id": "eng-coventry-city",
+      "name": "Coventry City",
+      "countryCode": "ENG",
+      "countryName": "England",
+      "primaryLeagueId": "eng-premier-league"
+    },
+    {
+      "id": "eng-nottingham",
+      "name": "Nottingham",
+      "countryCode": "ENG",
+      "countryName": "England",
+      "primaryLeagueId": "eng-premier-league"
+    },
+    {
+      "id": "eng-everton",
+      "name": "Everton",
+      "countryCode": "ENG",
+      "countryName": "England",
+      "primaryLeagueId": "eng-premier-league"
+    },
+    {
+      "id": "eng-tottenham",
+      "name": "Tottenham",
+      "countryCode": "ENG",
+      "countryName": "England",
+      "primaryLeagueId": "eng-premier-league"
+    },
+    {
+      "id": "eng-bournemouth",
+      "name": "Bournemouth",
+      "countryCode": "ENG",
+      "countryName": "England",
+      "primaryLeagueId": "eng-premier-league"
+    },
+    {
+      "id": "eng-aston-villa",
+      "name": "Aston Villa",
+      "countryCode": "ENG",
+      "countryName": "England",
+      "primaryLeagueId": "eng-premier-league"
+    },
+    {
+      "id": "eng-hull-city",
+      "name": "Hull City",
+      "countryCode": "ENG",
+      "countryName": "England",
+      "primaryLeagueId": "eng-premier-league"
+    },
+    {
+      "id": "eng-chelsea",
+      "name": "Chelsea",
+      "countryCode": "ENG",
+      "countryName": "England",
+      "primaryLeagueId": "eng-premier-league"
+    },
+    {
+      "id": "eng-newcastle",
+      "name": "Newcastle",
+      "countryCode": "ENG",
+      "countryName": "England",
+      "primaryLeagueId": "eng-premier-league"
+    },
+    {
+      "id": "eng-brentford",
+      "name": "Brentford",
+      "countryCode": "ENG",
+      "countryName": "England",
+      "primaryLeagueId": "eng-premier-league"
+    },
+    {
+      "id": "eng-leeds-united",
+      "name": "Leeds United",
+      "countryCode": "ENG",
+      "countryName": "England",
+      "primaryLeagueId": "eng-premier-league"
+    },
+    {
+      "id": "eng-brighton",
+      "name": "Brighton",
+      "countryCode": "ENG",
+      "countryName": "England",
+      "primaryLeagueId": "eng-premier-league"
+    },
+    {
+      "id": "eng-liverpool",
+      "name": "Liverpool",
+      "countryCode": "ENG",
+      "countryName": "England",
+      "primaryLeagueId": "eng-premier-league"
+    },
+    {
+      "id": "eng-manchester-city",
+      "name": "Manchester City",
+      "countryCode": "ENG",
+      "countryName": "England",
+      "primaryLeagueId": "eng-premier-league"
+    },
+    {
+      "id": "eng-arsenal",
+      "name": "Arsenal",
+      "countryCode": "ENG",
+      "countryName": "England",
+      "primaryLeagueId": "eng-premier-league"
+    },
+    {
+      "id": "es-malaga",
+      "name": "Málaga",
+      "countryCode": "ESP",
+      "countryName": "Spain",
+      "primaryLeagueId": "esp-la-liga"
+    },
+    {
+      "id": "es-elche",
+      "name": "Elche",
+      "countryCode": "ESP",
+      "countryName": "Spain",
+      "primaryLeagueId": "esp-la-liga"
+    },
+    {
+      "id": "es-getafe",
+      "name": "Getafe",
+      "countryCode": "ESP",
+      "countryName": "Spain",
+      "primaryLeagueId": "esp-la-liga"
+    },
+    {
+      "id": "es-levante",
+      "name": "Levante",
+      "countryCode": "ESP",
+      "countryName": "Spain",
+      "primaryLeagueId": "esp-la-liga"
+    },
+    {
+      "id": "es-celta-vigo",
+      "name": "Celta Vigo",
+      "countryCode": "ESP",
+      "countryName": "Spain",
+      "primaryLeagueId": "esp-la-liga"
+    },
+    {
+      "id": "es-valencia",
+      "name": "Valencia",
+      "countryCode": "ESP",
+      "countryName": "Spain",
+      "primaryLeagueId": "esp-la-liga"
+    },
+    {
+      "id": "es-osasuna",
+      "name": "Osasuna",
+      "countryCode": "ESP",
+      "countryName": "Spain",
+      "primaryLeagueId": "esp-la-liga"
+    },
+    {
+      "id": "es-rayo-vallecano",
+      "name": "Rayo Vallecano",
+      "countryCode": "ESP",
+      "countryName": "Spain",
+      "primaryLeagueId": "esp-la-liga"
+    },
+    {
+      "id": "es-dep-a-coruna",
+      "name": "Dep. A Coruña",
+      "countryCode": "ESP",
+      "countryName": "Spain",
+      "primaryLeagueId": "esp-la-liga"
+    },
+    {
+      "id": "es-racing-sant",
+      "name": "Racing Sant",
+      "countryCode": "ESP",
+      "countryName": "Spain",
+      "primaryLeagueId": "esp-la-liga"
+    },
+    {
+      "id": "es-espanyol",
+      "name": "Espanyol",
+      "countryCode": "ESP",
+      "countryName": "Spain",
+      "primaryLeagueId": "esp-la-liga"
+    },
+    {
+      "id": "es-alaves",
+      "name": "Alavés",
+      "countryCode": "ESP",
+      "countryName": "Spain",
+      "primaryLeagueId": "esp-la-liga"
+    },
+    {
+      "id": "es-real-sociedad",
+      "name": "Real Sociedad",
+      "countryCode": "ESP",
+      "countryName": "Spain",
+      "primaryLeagueId": "esp-la-liga"
+    },
+    {
+      "id": "es-athletic-club",
+      "name": "Athletic Club",
+      "countryCode": "ESP",
+      "countryName": "Spain",
+      "primaryLeagueId": "esp-la-liga"
+    },
+    {
+      "id": "es-villarreal",
+      "name": "Villarreal",
+      "countryCode": "ESP",
+      "countryName": "Spain",
+      "primaryLeagueId": "esp-la-liga"
+    },
+    {
+      "id": "es-sevilla",
+      "name": "Sevilla",
+      "countryCode": "ESP",
+      "countryName": "Spain",
+      "primaryLeagueId": "esp-la-liga"
+    },
+    {
+      "id": "es-real-betis",
+      "name": "Real Betis",
+      "countryCode": "ESP",
+      "countryName": "Spain",
+      "primaryLeagueId": "esp-la-liga"
+    },
+    {
+      "id": "es-atletico-madrid",
+      "name": "Atlético Madrid",
+      "countryCode": "ESP",
+      "countryName": "Spain",
+      "primaryLeagueId": "esp-la-liga"
+    },
+    {
+      "id": "es-real-madrid",
+      "name": "Real Madrid",
+      "countryCode": "ESP",
+      "countryName": "Spain",
+      "primaryLeagueId": "esp-la-liga"
+    },
+    {
+      "id": "es-barcelona",
+      "name": "Barcelona",
+      "countryCode": "ESP",
+      "countryName": "Spain",
+      "primaryLeagueId": "esp-la-liga"
+    },
+    {
+      "id": "fr-le-havre",
+      "name": "Le Havre",
+      "countryCode": "FRA",
+      "countryName": "France",
+      "primaryLeagueId": "fra-ligue-1"
+    },
+    {
+      "id": "fr-angers",
+      "name": "Angers",
+      "countryCode": "FRA",
+      "countryName": "France",
+      "primaryLeagueId": "fra-ligue-1"
+    },
+    {
+      "id": "fr-auxerre",
+      "name": "Auxerre",
+      "countryCode": "FRA",
+      "countryName": "France",
+      "primaryLeagueId": "fra-ligue-1"
+    },
+    {
+      "id": "fr-strasbourg",
+      "name": "Strasbourg",
+      "countryCode": "FRA",
+      "countryName": "France",
+      "primaryLeagueId": "fra-ligue-1"
+    },
+    {
+      "id": "fr-troyes",
+      "name": "Troyes",
+      "countryCode": "FRA",
+      "countryName": "France",
+      "primaryLeagueId": "fra-ligue-1"
+    },
+    {
+      "id": "fr-le-mans",
+      "name": "Le Mans",
+      "countryCode": "FRA",
+      "countryName": "France",
+      "primaryLeagueId": "fra-ligue-1"
+    },
+    {
+      "id": "fr-toulouse",
+      "name": "Toulouse",
+      "countryCode": "FRA",
+      "countryName": "France",
+      "primaryLeagueId": "fra-ligue-1"
+    },
+    {
+      "id": "fr-nice",
+      "name": "Nice",
+      "countryCode": "FRA",
+      "countryName": "France",
+      "primaryLeagueId": "fra-ligue-1"
+    },
+    {
+      "id": "fr-lens",
+      "name": "Lens",
+      "countryCode": "FRA",
+      "countryName": "France",
+      "primaryLeagueId": "fra-ligue-1"
+    },
+    {
+      "id": "fr-brest",
+      "name": "Brest",
+      "countryCode": "FRA",
+      "countryName": "France",
+      "primaryLeagueId": "fra-ligue-1"
+    },
+    {
+      "id": "fr-lorient",
+      "name": "Lorient",
+      "countryCode": "FRA",
+      "countryName": "France",
+      "primaryLeagueId": "fra-ligue-1"
+    },
+    {
+      "id": "fr-lille",
+      "name": "Lille",
+      "countryCode": "FRA",
+      "countryName": "France",
+      "primaryLeagueId": "fra-ligue-1"
+    },
+    {
+      "id": "fr-rennes",
+      "name": "Rennes",
+      "countryCode": "FRA",
+      "countryName": "France",
+      "primaryLeagueId": "fra-ligue-1"
+    },
+    {
+      "id": "fr-monaco",
+      "name": "Monaco",
+      "countryCode": "FRA",
+      "countryName": "France",
+      "primaryLeagueId": "fra-ligue-1"
+    },
+    {
+      "id": "fr-lyon",
+      "name": "Lyon",
+      "countryCode": "FRA",
+      "countryName": "France",
+      "primaryLeagueId": "fra-ligue-1"
+    },
+    {
+      "id": "fr-paris-fc",
+      "name": "Paris FC",
+      "countryCode": "FRA",
+      "countryName": "France",
+      "primaryLeagueId": "fra-ligue-1"
+    },
+    {
+      "id": "fr-marseille",
+      "name": "Marseille",
+      "countryCode": "FRA",
+      "countryName": "France",
+      "primaryLeagueId": "fra-ligue-1"
+    },
+    {
+      "id": "fr-paris-sg",
+      "name": "Paris SG",
+      "countryCode": "FRA",
+      "countryName": "France",
+      "primaryLeagueId": "fra-ligue-1"
+    },
+    {
+      "id": "it-udinese",
+      "name": "Udinese",
+      "countryCode": "ITA",
+      "countryName": "Italy",
+      "primaryLeagueId": "ita-serie-a"
+    },
+    {
+      "id": "it-parma",
+      "name": "Parma",
+      "countryCode": "ITA",
+      "countryName": "Italy",
+      "primaryLeagueId": "ita-serie-a"
+    },
+    {
+      "id": "it-venezia",
+      "name": "Venezia",
+      "countryCode": "ITA",
+      "countryName": "Italy",
+      "primaryLeagueId": "ita-serie-a"
+    },
+    {
+      "id": "it-fiorentina",
+      "name": "Fiorentina",
+      "countryCode": "ITA",
+      "countryName": "Italy",
+      "primaryLeagueId": "ita-serie-a"
+    },
+    {
+      "id": "it-lecce",
+      "name": "Lecce",
+      "countryCode": "ITA",
+      "countryName": "Italy",
+      "primaryLeagueId": "ita-serie-a"
+    },
+    {
+      "id": "it-sassuolo",
+      "name": "Sassuolo",
+      "countryCode": "ITA",
+      "countryName": "Italy",
+      "primaryLeagueId": "ita-serie-a"
+    },
+    {
+      "id": "it-monza",
+      "name": "Monza",
+      "countryCode": "ITA",
+      "countryName": "Italy",
+      "primaryLeagueId": "ita-serie-a"
+    },
+    {
+      "id": "it-torino",
+      "name": "Torino",
+      "countryCode": "ITA",
+      "countryName": "Italy",
+      "primaryLeagueId": "ita-serie-a"
+    },
+    {
+      "id": "it-cagliari",
+      "name": "Cagliari",
+      "countryCode": "ITA",
+      "countryName": "Italy",
+      "primaryLeagueId": "ita-serie-a"
+    },
+    {
+      "id": "it-genoa",
+      "name": "Genoa",
+      "countryCode": "ITA",
+      "countryName": "Italy",
+      "primaryLeagueId": "ita-serie-a"
+    },
+    {
+      "id": "it-napoli",
+      "name": "Napoli",
+      "countryCode": "ITA",
+      "countryName": "Italy",
+      "primaryLeagueId": "ita-serie-a"
+    },
+    {
+      "id": "it-atalanta",
+      "name": "Atalanta",
+      "countryCode": "ITA",
+      "countryName": "Italy",
+      "primaryLeagueId": "ita-serie-a"
+    },
+    {
+      "id": "it-bologna",
+      "name": "Bologna",
+      "countryCode": "ITA",
+      "countryName": "Italy",
+      "primaryLeagueId": "ita-serie-a"
+    },
+    {
+      "id": "it-frosinone",
+      "name": "Frosinone",
+      "countryCode": "ITA",
+      "countryName": "Italy",
+      "primaryLeagueId": "ita-serie-a"
+    },
+    {
+      "id": "it-juventus",
+      "name": "Juventus",
+      "countryCode": "ITA",
+      "countryName": "Italy",
+      "primaryLeagueId": "ita-serie-a"
+    },
+    {
+      "id": "it-como",
+      "name": "Como",
+      "countryCode": "ITA",
+      "countryName": "Italy",
+      "primaryLeagueId": "ita-serie-a"
+    },
+    {
+      "id": "it-roma",
+      "name": "Roma",
+      "countryCode": "ITA",
+      "countryName": "Italy",
+      "primaryLeagueId": "ita-serie-a"
+    },
+    {
+      "id": "it-milan",
+      "name": "Milan",
+      "countryCode": "ITA",
+      "countryName": "Italy",
+      "primaryLeagueId": "ita-serie-a"
+    },
+    {
+      "id": "it-inter",
+      "name": "Inter",
+      "countryCode": "ITA",
+      "countryName": "Italy",
+      "primaryLeagueId": "ita-serie-a"
+    },
+    {
+      "id": "it-lazio",
+      "name": "Lazio",
+      "countryCode": "ITA",
+      "countryName": "Italy",
+      "primaryLeagueId": "ita-serie-a"
+    }
+  ]
+}

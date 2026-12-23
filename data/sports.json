@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "sports": {
+    "football": {
+      "labels": {
+        "en": "Football",
+        "ru": "Футбол"
+      },
+      "icon": "⚽",
+      "color": "#2E86FF",
+      "ink": "#7AAEFF",
+      "featured": true,
+      "order": 10
+    },
+    "tennis": {
+      "labels": {
+        "en": "Tennis",
+        "ru": "Теннис"
+      },
+      "icon": "🎾",
+      "color": "#FF4D5E",
+      "ink": "#FF8A93",
+      "featured": true,
+      "order": 20
+    },
+    "basketball": {
+      "labels": {
+        "en": "Basketball",
+        "ru": "Баскетбол"
+      },
+      "icon": "🏀",
+      "color": "#FF9E1F",
+      "ink": "#FFB961",
+      "featured": true,
+      "order": 30
+    },
+    "hockey": {
+      "labels": {
+        "en": "Ice Hockey",
+        "ru": "Хоккей"
+      },
+      "icon": "🏒",
+      "color": "#31C9F0",
+      "ink": "#71D9F4",
+      "featured": true,
+      "order": 40
+    },
+    "cycling": {
+      "labels": {
+        "en": "Cycling",
+        "ru": "Велоспорт"
+      },
+      "icon": "🚴",
+      "color": "#16C874",
+      "ink": "#62DB9E",
+      "featured": false,
+      "order": 50
+    },
+    "auto": {
+      "labels": {
+        "en": "Auto Racing",
+        "ru": "Автогонки"
+      },
+      "icon": "🏎️",
+      "color": "#9E6DFF",
+      "ink": "#BC9BFF",
+      "featured": false,
+      "order": 60
+    },
+    "baseball": {
+      "labels": {
+        "en": "Baseball",
+        "ru": "Бейсбол"
+      },
+      "icon": "⚾",
+      "color": "#F2D64B",
+      "ink": "#F7E07E",
+      "featured": false,
+      "order": 70
+    },
+    "swimming": {
+      "labels": {
+        "en": "Swimming",
+        "ru": "Плавание"
+      },
+      "icon": "🏊",
+      "color": "#1FA2FF",
+      "ink": "#6BC4FF",
+      "featured": false,
+      "order": 80
+    },
+    "athletics": {
+      "labels": {
+        "en": "Athletics",
+        "ru": "Лёгкая атлетика"
+      },
+      "icon": "🏃",
+      "color": "#FF6B35",
+      "ink": "#FF9A73",
+      "featured": false,
+      "order": 90
+    },
+    "boxing": {
+      "labels": {
+        "en": "Boxing",
+        "ru": "Бокс"
+      },
+      "icon": "🥊",
+      "color": "#E5484D",
+      "ink": "#FF8A8E",
+      "featured": false,
+      "order": 100
+    },
+    "mma": {
+      "labels": {
+        "en": "MMA",
+        "ru": "ММА"
+      },
+      "icon": "🥋",
+      "color": "#C084FC",
+      "ink": "#D8B4FE",
+      "featured": false,
+      "order": 110
+    },
+    "golf": {
+      "labels": {
+        "en": "Golf",
+        "ru": "Гольф"
+      },
+      "icon": "⛳",
+      "color": "#22C55E",
+      "ink": "#86EFAC",
+      "featured": false,
+      "order": 120
+    },
+    "rugby": {
+      "labels": {
+        "en": "Rugby",
+        "ru": "Регби"
+      },
+      "icon": "🏉",
+      "color": "#A16207",
+      "ink": "#FACC15",
+      "featured": false,
+      "order": 130
+    },
+    "volleyball": {
+      "labels": {
+        "en": "Volleyball",
+        "ru": "Волейбол"
+      },
+      "icon": "🏐",
+      "color": "#F59E0B",
+      "ink": "#FCD34D",
+      "featured": false,
+      "order": 140
+    },
+    "snooker": {
+      "labels": {
+        "en": "Snooker",
+        "ru": "Снукер"
+      },
+      "icon": "🎱",
+      "color": "#DC2626",
+      "ink": "#FCA5A5",
+      "featured": false,
+      "order": 150
+    },
+    "handball": {
+      "labels": {
+        "en": "Handball",
+        "ru": "Гандбол"
+      },
+      "icon": "🤾",
+      "color": "#0EA5E9",
+      "ink": "#7DD3FC",
+      "featured": false,
+      "order": 160
+    },
+    "skiing": {
+      "labels": {
+        "en": "Skiing",
+        "ru": "Лыжный спорт"
+      },
+      "icon": "⛷️",
+      "color": "#38BDF8",
+      "ink": "#BAE6FD",
+      "featured": false,
+      "order": 170
+    },
+    "esports": {
+      "labels": {
+        "en": "Esports",
+        "ru": "Киберспорт"
+      },
+      "icon": "🎮",
+      "color": "#8B5CF6",
+      "ink": "#C4B5FD",
+      "featured": false,
+      "order": 180
+    }
+  }
+}

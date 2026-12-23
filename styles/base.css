@@ -1,0 +1,80 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: light;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--ma-color-canvas);
+  color: var(--ma-color-text-primary);
+  font-family: var(--ma-font-sans);
+  font-size: var(--ma-font-size-md);
+  line-height: var(--ma-line-height-normal);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a,
+input,
+select,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  color: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--ma-color-focus);
+  outline-offset: 2px;
+}
+
+::selection {
+  color: var(--ma-color-text-primary);
+  background: #DCE5FB;
+}
+
+.ma-mono,
+time,
+.ma-count,
+.ma-time-label {
+  font-family: var(--ma-font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.ma-muted {
+  color: var(--ma-color-text-tertiary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

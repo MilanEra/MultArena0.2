@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#FAFAF8" />
+  <meta name="description" content="MultArena — discover the world's sports calendar, see what overlaps, and plan what to watch." />
+  <meta property="og:title" content="MultArena — The World Sports Calendar" />
+  <meta property="og:description" content="Discover what's on, see what overlaps, and plan what to watch." />
+  <meta property="og:type" content="website" />
+  <title>MultArena — The World Sports Calendar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="./styles/tokens.css" />
+  <link rel="stylesheet" href="./styles/base.css" />
+  <link rel="stylesheet" href="./styles/components.css" />
+  <link rel="stylesheet" href="./styles/app.css" />
+</head>
+<body>
+  <div class="ma-app-shell">
+
+    <div class="ma-sportline" aria-hidden="true"></div>
+
+    <header class="ma-appbar">
+      <div class="ma-container ma-appbar__inner">
+        <a class="ma-brand" href="#calendar" aria-label="MultArena home">
+          <span class="ma-brand__mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          multarena
+        </a>
+        <nav class="ma-primary-nav" aria-label="Primary navigation" data-i18n-aria="access.primaryNav">
+          <a href="#calendar" aria-current="page" data-i18n="nav.calendar">Calendar</a>
+          <button type="button" class="ma-nav-link" data-destination="discover" data-i18n="nav.discover">Discover</button>
+          <button type="button" class="ma-nav-link" data-destination="following" data-i18n="nav.following">Following</button>
+          <button type="button" class="ma-nav-link" data-destination="watchlist" data-i18n="nav.watchlist">Watchlist</button>
+        </nav>
+        <div class="ma-appbar__utility">
+          <div class="ma-search">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+            <input id="globalSearch" type="search" autocomplete="off" role="combobox"
+              aria-expanded="false" aria-controls="searchResults" aria-haspopup="listbox"
+              aria-label="Search events, clubs and competitions" data-i18n-aria="search.placeholder"
+              placeholder="Find an event, club or competition" data-i18n-placeholder="search.placeholder" />
+            <kbd>/</kbd>
+          </div>
+          <button class="ma-icon-button" id="settingsButton" aria-label="Open display settings" data-i18n-aria="access.openSettings" title="Display settings">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.08a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.08a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.08a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="ma-radar" aria-label="Sports radar" data-i18n-aria="ticker.label">
+      <div class="ma-radar__brand"><i aria-hidden="true"></i><span data-i18n="ticker.label">SPORTS RADAR</span></div>
+      <div class="ma-radar__window"><div class="ma-radar__track" id="radarTrack"></div></div>
+      <div class="ma-radar__season" id="radarSeason"></div>
+    </div>
+
+    <main class="ma-container ma-calendar" id="calendar">
+      <div class="ma-toolbar">
+        <div class="ma-container ma-toolbar__inner">
+          <div class="ma-date-nav">
+            <button class="ma-icon-button" id="prevPeriod" aria-label="Previous period" data-i18n-aria="calendar.prevPeriod">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg>
+            </button>
+            <button class="ma-button" id="todayButton" data-i18n="calendar.today">Today</button>
+            <button class="ma-icon-button" id="nextPeriod" aria-label="Next period" data-i18n-aria="calendar.nextPeriod">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+            </button>
+          </div>
+          <div class="ma-date-label">
+            <span id="periodTitle">June 2027</span>
+            <span class="ma-date-label__meta" id="periodMeta"></span>
+          </div>
+          <div class="ma-toolbar-spacer"></div>
+          <div class="ma-view-switcher" role="group" aria-label="Calendar view" data-i18n-aria="access.calendarView">
+            <button data-view="day" data-i18n="view.day">Day</button>
+            <button data-view="week" data-i18n="view.week">Week</button>
+            <button data-view="month" data-i18n="view.month">Month</button>
+            <button data-view="year" data-i18n="view.year">Year</button>
+          </div>
+          <label class="ma-tz-select" for="timezoneMode">
+            <span>TZ</span>
+            <select id="timezoneMode" aria-label="Display timezone" data-i18n-aria="access.timezoneMode">
+              <option value="local" data-i18n="settings.localTimezone">My local timezone</option>
+              <option value="event" data-i18n="settings.eventTimezone">Event’s local timezone</option>
+              <option value="utc" data-i18n="settings.utc">UTC</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <div class="ma-filterbar">
+        <div class="ma-container ma-filterbar__inner">
+          <div class="ma-filter-heading">
+            <span class="ma-filter-heading__label" data-i18n="filters.label">FILTER BY SPORT</span>
+            <button id="clearFilters" class="ma-filter-clear" hidden data-i18n="filters.clear">Clear</button>
+          </div>
+          <div class="ma-chip-row" id="sportChips" role="group" aria-label="Sport filters" data-i18n-aria="access.sportFilters"></div>
+        </div>
+      </div>
+
+      <section class="ma-calendar-surface" aria-label="Calendar">
+        <div class="ma-section-heading">
+          <h2><span class="ma-section-index" id="sectionIndex">03</span><span id="sectionTitle">Month planner</span></h2>
+          <span class="ma-section-meta" id="sectionMeta"></span>
+        </div>
+        <div id="calendarContent" aria-live="polite"></div>
+        <div class="ma-legend" id="calendarLegend"></div>
+      </section>
+
+      <p class="ma-demo-notice">
+        <i aria-hidden="true">i</i>
+        <span><strong data-i18n="notice.title">Prototype mode.</strong>
+        <span data-i18n="notice.body">Every event in this interface is clearly-marked fictional demo data used to test the experience. No real fixtures, live scores or finished states are shown.</span></span>
+      </p>
+
+      <footer class="ma-page-footer">
+        <span>© 2027 MULTARENA</span>
+        <span data-i18n="footer.tagline">THE WORLD PLAYS ON.</span>
+        <a href="#calendar" data-i18n="footer.backToTop">Back to top ↑</a>
+      </footer>
+    </main>
+  </div>
+
+  <div class="ma-panel-backdrop" id="eventPanelBackdrop" hidden></div>
+  <aside class="ma-panel" id="eventPanel" role="dialog" aria-modal="true" aria-labelledby="panelTitle" hidden>
+    <div class="ma-panel__head">
+      <span class="ma-panel__kicker" id="panelKicker"></span>
+      <button class="ma-icon-button" id="closePanel" aria-label="Close event details" data-i18n-aria="access.closeEvent">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+      </button>
+    </div>
+    <div class="ma-panel__body">
+      <div class="ma-panel__sport" id="panelSport"></div>
+      <h2 id="panelTitle"></h2>
+      <p class="ma-panel__description" id="panelDescription"></p>
+      <div class="ma-panel__meta" id="panelMeta"></div>
+      <div class="ma-panel__overlap" id="panelOverlap"></div>
+    </div>
+    <div class="ma-panel__actions">
+      <button class="ma-button ma-button--primary" id="copyEventLink" data-i18n="modal.copyLink">Copy event link</button>
+      <button class="ma-button" id="closePanelSecondary" data-i18n="common.done">Done</button>
+    </div>
+  </aside>
+
+  <div class="ma-panel-backdrop" id="settingsBackdrop" hidden></div>
+  <section class="ma-settings" id="settingsPanel" role="dialog" aria-modal="true" aria-labelledby="settingsTitle" hidden>
+    <div class="ma-settings__head">
+      <div>
+        <div class="ma-panel__kicker" data-i18n="settings.kicker">PERSONALISE YOUR VIEW</div>
+        <h2 id="settingsTitle" data-i18n="settings.title">Display settings</h2>
+      </div>
+      <button class="ma-icon-button" id="closeSettings" aria-label="Close settings" data-i18n-aria="access.closeSettings">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+      </button>
+    </div>
+    <label class="ma-settings__row">
+      <span><strong data-i18n="settings.timezone">Timezone</strong><small data-i18n="settings.timezoneHint">Choose how event times are displayed.</small></span>
+      <select id="settingsTimezone">
+        <option value="local" data-i18n="settings.localTimezone">My local timezone</option>
+        <option value="event" data-i18n="settings.eventTimezone">Event’s local timezone</option>
+        <option value="utc" data-i18n="settings.utc">UTC</option>
+      </select>
+    </label>
+    <label class="ma-settings__row">
+      <span><strong data-i18n="settings.language">Interface language</strong><small data-i18n="settings.languageHint">Choose the language used across MultArena.</small></span>
+      <select id="languageMode" aria-label="Interface language" data-i18n-aria="settings.language">
+        <option value="en">English</option>
+        <option value="ru">Русский</option>
+      </select>
+    </label>
+    <div class="ma-settings__foot" data-i18n="settings.footnote">Preferences are saved in this browser on this device.</div>
+  </section>
+
+  <div class="ma-toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="ma-search-results" id="searchResults" role="listbox" aria-label="Search results" hidden></div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0.0",
+  "defaultSport": "football",
+  "availableSports": [
+    "football"
+  ],
+  "plannedSports": [
+    "tennis",
+    "basketball",
+    "hockey"
+  ],
+  "sports": {
+    "football": {
+      "status": "active",
+      "path": "football/",
+      "files": {
+        "competitions": "competitions.json",
+        "clubs": "clubs.json",
+        "events": "events.json"
+      }
+    }
+  }
+}
